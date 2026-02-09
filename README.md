@@ -39,7 +39,7 @@ calculator-project/
 ## 🚀 How to Run the Project
 
 1. Download or clone this repository:
-   git clone https://github.com/your-username/calculator-project.git
+   git clone https://github.com/krishnakeerthanamitte-tech/calculator-project.git
 2. Open the project folder.
    Double-click on index.html
     OR
